@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cooperativa JABCAP</title>
+  <!-- Font Awesome CDN -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    /* Reset básico */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      color: #333;
+      padding: 0 0px;
+      background-color: #f9f9f9;
+    }
+
+    /* Header e Navbar */
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 20px;
+      background-color: #28a745;
+      color: white;
+      flex-wrap: wrap;
+    }
+
+    .logo img {
+      height: 50px;
+      width: auto;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 20px;
+    }
+
+    .nav-links a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+
+    .nav-links a:hover {
+      color: #a3e635;
+    }
+
+    /* Hero */
+    .hero {
+      position: relative;
+      text-align: center;
+      padding: 80px 20px;
+      background-color: #d4edda;
+      background-image: url(images/jabcap\ correto.png);
+      background-size: cover;
+      background-position: center right;
+      background-repeat: no-repeat;
+      color: white;
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      top:0; left:0;
+      width:100%; height:100%;
+      background-color: rgba(0,0,0,0.3);
+      z-index:0;
+    }
+
+    .hero h1, .hero p {
+      position: relative;
+      z-index: 1;
+    }
+
+    .hero h1 {
+      font-size: 2.5rem;
+      margin-bottom: 15px;
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+    }
+
+    /* Atividades */
+    .atividades {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 20px;
+      padding: 40px 20px;
+    }
+
+    .card {
+      flex: 1 1 30%;
+      min-height: 350px;
+      background-color: white;
+      border-radius: 10px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      padding: 20px;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-start;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .card img {
+      max-width: 100%;
+      border-radius: 6px;
+      margin-bottom: 15px;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    }
+
+    /* Dados */
+    .dados {
+      background-color: #28a745;
+      color: white;
+      display: flex;
+      justify-content: space-around;
+      flex-wrap: wrap;
+      text-align: center;
+      padding: 40px 20px;
+    }
+
+    .dado {
+      margin: 15px;
+    }
+
+    .dado h2 {
+      font-size: 2rem;
+      margin-bottom: 5px;
+    }
+
+    /* Sobre Nós */
+    .sobre {
+      text-align: center;
+      padding: 60px 20px;
+      background-color: #d4edda;
+    }
+
+    .sobre h2 {
+      font-size: 2rem;
+      margin-bottom: 20px;
+    }
+
+    .redes-sociais {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      flex-wrap: wrap;
+      margin: 30px 0;
+    }
+
+    .redes-sociais a {
+      color: #28a745;
+      font-size: 28px;
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    footer {
+      text-align: center;
+      background-color: #333;
+      color: white;
+      padding: 20px 0;
+    }
+
+    /* Responsividade */
+    @media(max-width: 900px){
+      .card { flex: 1 1 45%; }
+    }
+
+    @media(max-width: 600px){
+      header { flex-direction: column; align-items: center; gap: 10px; }
+      .nav-links { flex-direction: column; gap: 10px; }
+      .card { flex: 1 1 100%; }
+      .hero h1 { font-size: 2rem; }
+      .hero p { font-size: 1rem; }
+      .dado h2 { font-size: 1.5rem; }
+      iframe { height: 300px; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo"><img src="images/logo 13.png" alt="Logo Cooperativa" style="width: 60px; height: 60px;"></div>
+  <div class="nav-links">
+    <a href="#atividades">O que fazemos</a>
+    <a href="#dados">Dados</a>
+    <a href="#sobre">Sobre Nós</a>
+  </div>
+</header>
+
+<section class="hero">
+  <h1>Juntos pelo avanço da biocultura, agricultura e preservação.</h1>
+  <p>Transformando o mundo em um lugar melhor.</p>
+</section>
+
+<section class="atividades" id="atividades">
+  <div class="card">
+    <img src="images/bife.jpg" alt="Atividade 1">
+    <h3>Receita sustentável</h3>
+    <p>Bife feito de casca de banana.</p>
+  </div>
+  <div class="card">
+    <img src="images/ecobag 2.png" alt="Atividade 2">
+    <h3>Sacolas</h3>
+    <p>Produzimos peças sustentáveis e com design único.</p>
+  </div>
+  <div class="card">
+    <img src="images/Bolo-de-casca-de-banana-Bolos-para-vender (1).jpg" alt="Atividade 3">
+    <h3>Em produção...</h3>
+    <p>Bolo feito de casca de banana.</p>
+  </div>
+</section>
+
+<section class="dados" id="dados">
+  <div class="dado">
+    <h2>+30%</h2>
+    <p>Do seu lixo vira produto</p>
+  </div>
+  <div class="dado">
+    <h2>10</h2>
+    <p>Anos de atuação</p>
+  </div>
+  <div class="dado">
+    <h2>500+</h2>
+    <p>Materiais reaproveitados</p>
+  </div>
+</section>
+
+<section class="sobre" id="sobre">
+  <div style="max-width: 700px; margin: 0 auto; text-align: center;">
+    <h2>Sobre Nós</h2>
+    <p>
+      Somos uma cooperativa dedicada a fortalecer o espírito de cooperação,
+      incentivar a produção sustentável e criar oportunidades de aprendizado
+      e crescimento para nossos membros e comunidade.
+    </p>
+
+    <div class="redes-sociais">
+      <a href="https://www.instagram.com" target="_blank"><i class="fab fa-instagram"></i> Instagram</a>
+      <a href="https://www.linkedin.com" target="_blank"><i class="fab fa-linkedin"></i> LinkedIn</a>
+      <a href="https://wa.me/1234567890" target="_blank"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+    </div>
+
+    <p style="font-weight: bold; margin-top: 15px;">
+      Endereço: R. Benedito Freire da Paz, 197 - Boa Esperança, Santa Luzia - MG, 33035-230
+    </p>
+
+    <div style="margin-top: 20px; display: flex; justify-content: center;">
+      <iframe 
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3754.7387956751936!2d-43.87071792477712!3d-19.76624928158567!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xa686b52506146b%3A0xfdf837622bc1eb1!2sCentro%20de%20Forma%C3%A7%C3%A3o%20Profissional%20Jo%C3%A3o%20Carlos%20Giovannini%20-%20SENAI%20Santa%20Luzia!5e0!3m2!1spt-BR!2sbr!4v1758677882192!5m2!1spt-BR!2sbr" 
+        width="100%" 
+        height="400" 
+        style="border:0; max-width: 700px;" 
+        allowfullscreen="" 
+        loading="lazy">
+      </iframe>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>&copy; 2025 Cooperativa JABCAP. Todos os direitos reservados.</p>
+</footer>
+</body>
+</html>
